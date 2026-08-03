@@ -1,35 +1,84 @@
 <!DOCTYPE html>
-<html lang="pt-br">
+<html lang="pt-BR">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Como Funcionam as Corridas | MotoGP Blog</title>
     <link rel="stylesheet" href="style.css">
-    <title>Document</title>
 </head>
 <body>
-   <header>
-    <h1>motoGP</h1>
-   </header>
 
-   <main>
-        <section>
-            <h2>Introdução</h2>
-            <p>Olá! Este é o meu espaço dedicado inteiramente ao universo da MotoGP, 
-                a categoria máxima do motociclismo mundial.</p>
-            <h2>Como tudo começou?</h2>
-            <p>Recentemente, comecei a acompanhar a MotoGP e me apaixonei completamente pela adrenalina, 
-                pelas disputas milimétricas e pela emoção das duas rodas. Fiquei tão empolgada 
-                com esse novo mundo que decidi criar este site! Minha ideia é registrar aqui a minha 
-                jornada de descoberta, compartilhando cada aprendizado e cada corrida emocionante 
-                com vocês.</p>
-            <h2>O que você vai encontrar por aqui?</h2>
-            <p>Visão de Fã: Minhas reações e opiniões sinceras sobre as Corridas Sprint e os Grandes 
-                Prêmios.</p>
-            <p>Aprendendo Juntos: Explicações simples sobre regras, categorias (Moto3, Moto2 
-                e MotoGP) e como funcionam as motos.</p>
-            <p>Notícias do Paddock: Atualizações sobre os pilotos, 
-                equipes e a disputa pelo campeonato.</p>
-        </section>
-   </main>
+    <header>
+        <div class="container header-flex">
+            <span class="logo">MotoGP<span>Blog</span></span>
+            <button id="theme-toggle" class="btn-theme" aria-label="Mudar tema">🌓 Alternar Tema</button>
+        </div>
+    </header>
+
+    <main class="container">
+        <article class="post">
+            <h1>Como funciona um fim de semana de corrida na MotoGP?</h1>
+            <p class="post-meta">Publicado em 3 de Agosto de 2026 • Por Você</p>
+            
+            <p>A MotoGP não é apenas alinhar as motos no domingo e correr. Existe uma batalha estratégica intensa que começa muito antes da luz verde. Entenda como funciona a dinâmica do maior campeonato de motovelocidade do mundo!</p>
+
+            <h2>🗓️ O Cronograma do Fim de Semana</h2>
+            
+            <div class="cronograma">
+                <div class="dia">
+                    <h3>Sexta-Feira: A Pressão</h3>
+                    <ul>
+                        <li><strong>Treino Livre 1 (FP1):</strong> Ajustes iniciais e reconhecimento da pista.</li>
+                        <li><strong>Treino Oficial (Practice):</strong> Os 10 mais rápidos garantem vaga direta no Q2.</li>
+                    </ul>
+                </div>
+
+                <div class="dia">
+                    <h3>Sábado: O Caos e a Velocidade</h3>
+                    <ul>
+                        <li><strong>Treino Livre 2 (FP2):</strong> Definição do ritmo de corrida.</li>
+                        <li><strong>Qualificação (Q1 e Q2):</strong> Definição do grid de largada e da Pole Position.</li>
+                        <li><strong>Corrida Sprint:</strong> Corrida curta que vale metade dos pontos.</li>
+                    </ul>
+                </div>
+
+                <div class="dia">
+                    <h3>Domingo: O Grande Dia</h3>
+                    <ul>
+                        <li><strong>Warm Up:</strong> 10 minutos de ajustes finais.</li>
+                        <li><strong>Corrida Principal:</strong> O evento principal com duração de 40 a 45 minutos.</li>
+                    </ul>
+                </div>
+            </div>
+
+            <h2>📊 Sistema de Pontuação</h2>
+            <p>A pontuação varia drasticamente entre o sábado e o domingo. Veja abaixo:</p>
+            
+            <div class="table-container">
+                <table>
+                    <thead>
+                        <tr>
+                            <th>Posição</th>
+                            <th>Domingo (Principal)</th>
+                            <th>Sábado (Sprint)</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr><td>1º Lugar</td><td>25 pontos</td><td>9 pontos</td></tr>
+                        <tr><td>2º Lugar</td><td>20 pontos</td><td>8 pontos</td></tr>
+                        <tr><td>3º Lugar</td><td>16 pontos</td><td>7 pontos</td></tr>
+                        <tr><td>4º Lugar</td><td>13 pontos</td><td>6 pontos</td></tr>
+                        <tr><td>5º Lugar</td><td>11 pontos</td><td>5 pontos</td></tr>
+                    </tbody>
+                </table>
+            </div>
+        </article>
+    </main>
+
+    <footer>
+        <p>&copy; 2026 MotoGP Blog. Criado com GitHub Pages.</p>
+    </footer>
+
+    <script src="script.js"></script>
 </body>
 </html>
